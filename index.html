@@ -76,40 +76,82 @@
 
         <h2>Information Collection and Use</h2>
 
-        <p>Bebilog is designed with a privacy-first architecture. All data you create — including baby profiles, growth records, feeding logs, sleep records, photos, and other activity data — is stored exclusively on your device. We do not collect, transmit, or store any of your personal information on external servers.</p>
+        <p>Bebilog is designed with a privacy-first architecture. All data you create — including baby profiles, growth records, feeding logs, sleep records, photos, and other activity data — is stored on your device. It leaves your device only through the features described below, such as iCloud Sync or sharing. We do not run servers that receive or store your records, and we cannot see them.</p>
 
-        <p>The app does not use any third-party analytics, advertising SDKs, or tracking services. No personally identifiable information is collected by us in any way.</p>
+        <p>The app does not use advertising SDKs or tracking services, and we do not run any analytics. On Android, some Google components send technical data to Google; see <a href="#android">Bebilog for Android</a>. The only personal information we receive is what you choose to send us, for example in a support email.</p>
 
         <h2>Network Access</h2>
 
-        <p>Bebilog works entirely offline for all daily recording features. Internet access is required only for the following purpose:</p>
+        <p>On iPhone, Bebilog works entirely offline for all daily recording features. Internet access is used only for the following purposes:</p>
 
         <ul>
             <li><strong>In-App Purchases:</strong> The app communicates with Apple's StoreKit servers to load product pricing and to process or restore purchases. This is handled entirely by Apple's secure infrastructure.</li>
+            <li><strong>iCloud Sync (optional):</strong> See <a href="#icloud">iCloud Sync and Family Sharing</a>.</li>
+            <li><strong>Speech recognition (optional):</strong> See <a href="#speech">Voice Entry and Apple Intelligence</a>.</li>
         </ul>
 
-        <p>No user-created content (baby data, photos, records, etc.) is ever transmitted over the network.</p>
+        <p>If you do not use these optional features, or share or export anything yourself, the app does not send your records or photos over the network.</p>
+
+        <h2 id="icloud">iCloud Sync and Family Sharing (iPhone)</h2>
+
+        <ul>
+            <li><strong>iCloud Sync</strong> is optional. If you turn it on, your baby profiles and records are stored in your own iCloud account so that they can sync between your Apple devices. You choose whether to include original photos and videos as well. Apple stores this data under its own terms and privacy policy. We cannot access it.</li>
+            <li><strong>Share with Family</strong> is optional and uses iCloud. The people you invite can see, add and change that baby's records, and see photo previews. You can stop sharing at any time.</li>
+            <li><strong>Sync in Person</strong> is optional. It copies one baby's records directly between two nearby phones over an encrypted connection, without a server of ours. Photos, videos and audio are not copied.</li>
+            <li><strong>Device backups:</strong> If you back up your iPhone with iCloud Backup or a computer, the backup can include Bebilog's data.</li>
+            <li><strong>Apple Watch:</strong> If you use the watch app, records pass between your iPhone and your paired Apple Watch.</li>
+        </ul>
+
+        <h2 id="speech">Voice Entry and Apple Intelligence (iPhone)</h2>
+
+        <p>If you use voice entry in Smart Log, Apple's speech recognition turns your speech into text. Depending on your device and language, Apple may process the audio on its servers. Bebilog does not store this audio and keeps only the text. Voice entry is optional; you can type instead.</p>
+
+        <p>On supported iPhones, Smart Log and AI Insights use Apple's on-device model. That processing happens on your iPhone.</p>
 
         <h2>App Permissions</h2>
 
-        <p>Bebilog may request the following device permissions, each only when you initiate the related feature:</p>
+        <p>On iPhone, Bebilog may request the following device permissions, each only when you initiate the related feature:</p>
 
         <ul>
             <li><strong>Photo Library:</strong> Requested only when you choose to select or save media within the app.</li>
             <li><strong>Camera:</strong> Requested only when you use the in-app camera to take photos or videos.</li>
-            <li><strong>Microphone:</strong> Requested only when you record audio or video with sound.</li>
+            <li><strong>Microphone:</strong> Requested only when you use voice entry, or record audio or video with sound.</li>
+            <li><strong>Speech Recognition:</strong> Requested only when you use voice entry in Smart Log.</li>
+            <li><strong>Local Network:</strong> Requested only when you use Sync in Person.</li>
             <li><strong>Notifications:</strong> Requested only when you enable reminders for vaccines, medicine schedules, appointments, or pumping timers.</li>
         </ul>
 
         <p>You can revoke or change any of these permissions at any time in your device's iOS Settings.</p>
 
+        <h2 id="android">Bebilog for Android</h2>
+
+        <p>This section applies to the Android version of Bebilog. Where it differs from the rest of this policy, this section applies.</p>
+
+        <ul>
+            <li><strong>Storage:</strong> Your records, photos and settings are stored on your device. The Android version has no account, no cloud sync and no family sharing, and it turns off Android's automatic backup and device transfer for its data. We do not receive your records.</li>
+            <li><strong>Purchases:</strong> Google Play handles purchases, subscriptions and refunds. The app asks Google Play for prices and for your purchase status. We do not receive your payment card details.</li>
+            <li><strong>Voice entry:</strong> If you tap the microphone in Smart Log, your speech goes to the speech recognition service on your device, which is usually provided by Google. Depending on your device and its settings, that service may send the audio to its servers. Bebilog does not store the audio and keeps only the text. Voice entry is optional; you can type instead.</li>
+            <li><strong>Photo stickers:</strong> Make Sticker uses Google ML Kit to cut your baby out of a photo. The photo is processed on your device and is not sent to Google. ML Kit may send Google technical data for diagnostics and usage analytics, such as device model, Android version, app version, installation or device identifiers, performance measurements and error codes. This data is encrypted in transit.</li>
+            <li><strong>Ratings and diagnostics:</strong> The app may ask Google Play to show its rating window. Google Play may also give us crash and performance reports from devices whose owners agreed to share them with Google. These reports are not designed to include your baby's records.</li>
+            <li><strong>Sharing and export:</strong> Data leaves the app when you choose to share or export it, for example a photo, a doctor summary or a recovery file. If you contact support from the app, the email includes the app version, Android version, device type, language, time zone and the number of records, but no names, notes or photos. You can review the email before you send it.</li>
+            <li><strong>Moving from iPhone:</strong> If you import a recovery file from the iPhone app, it is read on your device only.</li>
+            <li><strong>Permissions:</strong> The app asks for the microphone when you use voice entry, and for notifications for reminders and timers. It may also ask to set exact alarms so that reminders arrive on time. Photos come from the Android photo picker or your camera app, so Bebilog does not ask for access to your whole photo library. You can change permissions in Android Settings.</li>
+            <li><strong>Deletion:</strong> You can delete records in the app. Uninstalling the app deletes the data stored in it. Files you exported or shared are not deleted.</li>
+        </ul>
+
+        <p>Google handles the data its services receive under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+        <h2>Support Emails</h2>
+
+        <p>If you email us from the app, a technical diagnostic file may be attached. It includes the app version, system version, device type, language, time zone, sync status and, on iPhone, a technical log from the last 7 days. It is not designed to include names, notes or photos. You can review the email, and remove the attachment, before you send it. We use what you send only to help you.</p>
+
         <h2>Cookies</h2>
 
-        <p>Bebilog is a native iOS application and does not use cookies. The app does not embed any web content or third-party services that use cookies.</p>
+        <p>Bebilog is a native app and does not use cookies. The app does not embed any web content or third-party services that use cookies.</p>
 
         <h2>Data Security</h2>
 
-        <p>Your data is protected by Apple's device-level encryption and iOS app sandboxing. All information exists only within the app's private container on your device and cannot be accessed by other apps. We do not have access to your data at any time.</p>
+        <p>Your data is protected by the device encryption and app sandboxing of iOS or Android. On your device, Bebilog's data is kept in the app's private storage, which other apps cannot read. Data you sync to iCloud is protected by Apple. We do not have access to your records.</p>
 
         <h2>Data Deletion</h2>
 
@@ -117,12 +159,13 @@
 
         <ul>
             <li>You can delete individual baby profiles and all associated records directly within the app.</li>
-            <li>Uninstalling Bebilog will permanently and irrevocably delete all local data stored by the app.</li>
+            <li>Uninstalling Bebilog permanently deletes the data stored by the app on that device.</li>
+            <li>Uninstalling does not delete data that you synced to iCloud. On iPhone, you can manage or delete it in Settings, under your name, iCloud, then storage. It also does not delete backups, files you exported, or copies that other people received.</li>
         </ul>
 
         <h2>Children's Privacy</h2>
 
-        <p>Bebilog is a baby tracking tool designed for use by parents and guardians. The app does not target or knowingly collect personally identifiable information from children. All data entered into the app is provided by the parent or guardian and remains under their control on their own device.</p>
+        <p>Bebilog is a baby tracking tool designed for use by parents and guardians. The app does not target or knowingly collect personally identifiable information from children. All data entered into the app is provided by the parent or guardian and remains under their control.</p>
 
         <h2>Links to Other Sites</h2>
 
@@ -136,7 +179,7 @@
 
         <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <a href="mailto:Bebilog@outlook.com">Bebilog@outlook.com</a>.</p>
 
-        <p class="updated">Last updated: February 2026</p>
+        <p class="updated">Last updated: December 2026</p>
     </div>
 </body>
 </html>
